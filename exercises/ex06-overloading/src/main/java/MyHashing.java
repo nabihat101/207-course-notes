@@ -72,6 +72,11 @@ public class MyHashing {
    */
   public static int hash(String value) {
     // TODO: String.toCharArray() may help.
-
+    char[] val = value.toCharArray();
+    int sum = 0;
+    for (int i = 0; i < val.length; i++) {
+      sum += val[i];
+    }
+    return sum;
   }
 }

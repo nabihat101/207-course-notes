@@ -61,8 +61,15 @@ public class Point {
     // TODO: check that o is a Point (use `instanceof`), cast it, and compare
     //       the x and y fields.
 
+    if (! (o instanceof Point)) {
+      return false;
+    }
+    Point a = (Point) o;
 
-
+    if ((a.x == this.x) && (a.y == this.y)) {
+      return true;
+    }
+    return false;
   }
 
   /**

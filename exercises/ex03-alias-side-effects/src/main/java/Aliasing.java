@@ -56,5 +56,10 @@ public class Aliasing {
      */
     public static int[] addCopy(int[] arr, int amount) {
         // TODO: complete
+        int[] new_copy = new int[arr.length];
+        for (int i = 0; i < new_copy.length; i++) {
+            new_copy[i] = arr[i] + amount;
+        }
+        return new_copy;
     }
 }
